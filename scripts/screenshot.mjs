@@ -5,7 +5,12 @@ import { chromium } from 'playwright-core';
 import { mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 
-const BASE_URL = process.env.BASE_URL ?? 'http://127.0.0.1:4173';
+// BASE_URL 必填（指向 npm run preview 输出的地址 + /demo 路径）；不内置本机地址默认值
+const BASE_URL = process.env.BASE_URL;
+if (!BASE_URL) {
+  console.error('BASE_URL is required, e.g. BASE_URL=<preview server address>/demo npm run screenshots');
+  process.exit(1);
+}
 const OUT_DIR = resolve('screenshots');
 
 // 与三条验收标准一一对应；settle 时间给足演示模式的自动交互
