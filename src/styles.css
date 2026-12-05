@@ -1,0 +1,157 @@
+:root {
+  font-family: 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  color: rgba(0, 0, 0, 0.9);
+}
+
+body {
+  margin: 0;
+  background: #f5f6f8;
+}
+
+.review-queue-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 20px 24px 40px;
+}
+
+.page-header {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.page-header h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.page-path {
+  font-size: 13px;
+  color: #6b7280;
+  background: #eef1f5;
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+
+.page-sub {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  background: #fff;
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.filter-label {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.filter-count {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.proposal-term {
+  font-weight: 600;
+}
+
+.proposal-definition {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+.proposal-aliases {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 2px;
+}
+
+/* 证据片段面板 */
+.evidence-panel {
+  font-size: 12px;
+}
+
+.evidence-snippet {
+  margin: 0;
+  padding: 6px 8px;
+  background: #fffbeb;
+  border-left: 3px solid #f59e0b;
+  line-height: 1.6;
+}
+
+.evidence-mark {
+  background: #fbbf24;
+  padding: 0 2px;
+  border-radius: 2px;
+  font-weight: 600;
+}
+
+.evidence-pointer {
+  color: #9ca3af;
+  margin-top: 4px;
+}
+
+.evidence-empty {
+  color: #cbd2dc;
+}
+
+.evidence-missing {
+  color: #b45309;
+  background: #fef3c7;
+  border: 1px solid #fbbf24;
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 12px;
+}
+
+/* 驳回对话框 */
+.reject-dialog-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.reject-hint {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 0 0 8px;
+}
+
+.reject-reason {
+  min-height: 96px;
+  border: 1px solid #dcdcdc;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 13px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.reject-error {
+  color: #d54941;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.reject-dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

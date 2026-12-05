@@ -1,0 +1,4 @@
+node_modules/
+dist/
+solution_text.txt
+*.log
